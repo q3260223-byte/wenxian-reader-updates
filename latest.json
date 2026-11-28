@@ -1,7 +1,7 @@
 {
- "version": "1.0.24",
- "notes": "新增写作工作台：场景栏、课题、侧边助理、写作与导出 Word、研究笔记、投稿前检查、语音输入",
- "bundle": "wenxian-1.0.24.bundle",
- "sig": "aRNp30mEB3IXneU49VkPyjf2JSCQ7/870QyOe16Tr/+Pzrq9cUM7KVXdzzC8esTyBksjwLQSEhQlOKwPl9ChAA==",
+ "version": "1.0.25",
+ "notes": "导入 Word：已经写好的章节可以读进来，改完再导出，沿用原来的样式",
+ "bundle": "wenxian-1.0.25.bundle",
+ "sig": "DuSAnZCvRU9BeVX76blAypoajq4dQkolfPMGSF+1XGgIXfXr/aDLpHgE6qU6eXovxAZWwewMZaW7peEGKqbqBA==",
  "date": "2026-11-28"
 }
