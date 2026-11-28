@@ -1,7 +1,7 @@
 {
- "version": "1.0.28",
- "notes": "对话移到左边常驻，右边是阅读/写作等内容；助理可以加附件（照片、截图、PDF、Word、文本，可粘贴、拖进来）；左栏改成课题分组+最近使用；写作时可换对照文献、翻页、缩放，稿子宽窄可拖；Ctrl/⌘+滚轮或双指捏合缩放文献",
- "bundle": "wenxian-1.0.28.bundle",
- "sig": "3v5CakweT3Fw7HOfEiGdAGLtaHCdJ6I0bW2n58fvp+kmRA2WFLa7zfO9dcUWxTvcS0VQMh/9xUVD2BFzZmaCBQ==",
+ "version": "1.0.29",
+ "notes": "助理输入框下面加了「深想」：这一条交给最强的 Fable 来想（更慢，价格是平时两倍），发完自动关上；Key 用不了 Fable 时自动改用平时的模型",
+ "bundle": "wenxian-1.0.29.bundle",
+ "sig": "ql1/RLYpzbLtBRM71R4ndB1HL2dZ5Ti8ZjH6BA9QTkyNS4bELBhdEXz9mrcSBES6m7v0aBNrPXpiewGWX2cOAA==",
  "date": "2026-11-28"
 }
