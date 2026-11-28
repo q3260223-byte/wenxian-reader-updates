@@ -1,7 +1,7 @@
 {
- "version": "1.0.27",
- "notes": "助理改成像 Claude 桌面端那样对话：逐字输出、显示思考过程、Markdown 排版、复制 / 重新生成 / 修改提问、多段历史对话、面板可拖宽",
- "bundle": "wenxian-1.0.27.bundle",
- "sig": "mn0sM6THGAjms5JaDlHanH24K9ocLMZJQEFhrZ2dpDsgoKIdbXa+FiV8oN9to57Uhcgc1USS9u3b6J4ym8HPCQ==",
+ "version": "1.0.28",
+ "notes": "对话移到左边常驻，右边是阅读/写作等内容；助理可以加附件（照片、截图、PDF、Word、文本，可粘贴、拖进来）；左栏改成课题分组+最近使用；写作时可换对照文献、翻页、缩放，稿子宽窄可拖；Ctrl/⌘+滚轮或双指捏合缩放文献",
+ "bundle": "wenxian-1.0.28.bundle",
+ "sig": "3v5CakweT3Fw7HOfEiGdAGLtaHCdJ6I0bW2n58fvp+kmRA2WFLa7zfO9dcUWxTvcS0VQMh/9xUVD2BFzZmaCBQ==",
  "date": "2026-11-28"
 }
