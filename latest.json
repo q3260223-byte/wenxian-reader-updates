@@ -1,7 +1,7 @@
 {
- "version": "1.0.29",
- "notes": "助理输入框下面加了「深想」：这一条交给最强的 Fable 来想（更慢，价格是平时两倍），发完自动关上；Key 用不了 Fable 时自动改用平时的模型",
- "bundle": "wenxian-1.0.29.bundle",
- "sig": "ql1/RLYpzbLtBRM71R4ndB1HL2dZ5Ti8ZjH6BA9QTkyNS4bELBhdEXz9mrcSBES6m7v0aBNrPXpiewGWX2cOAA==",
+ "version": "1.0.30",
+ "notes": "配色挪进了「设置」，顶栏的「检查更新」平时不占地方、有新版本时才出现；新建课题后马上在里面开新对话也能切过去了；统一配置里新加的 Claude 不用重开应用就能用上（深想按钮会自己出现）",
+ "bundle": "wenxian-1.0.30.bundle",
+ "sig": "Ct598NVPmmwMVu9M6ikpupgRVDa0VCTS5kdRMwpY/GFKtUS6NJNYjOKMwIDMAM7aDe8h+8By6Y56udTI99jmBA==",
  "date": "2026-11-28"
 }
