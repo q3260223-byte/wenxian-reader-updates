@@ -1,7 +1,7 @@
 {
- "version": "1.0.26",
- "notes": "日常和写作改用 Claude 时，扫描页的翻译、识别能把页面图片正确发给 Claude",
- "bundle": "wenxian-1.0.26.bundle",
- "sig": "w4rwLXC/+aKReVR2AWlqco+EdzOfhaAD1xgFrJRe+xIChKENEmLAeoekVNMMSHsfATwI2X6AVSR9Z9hKFr07AQ==",
+ "version": "1.0.27",
+ "notes": "助理改成像 Claude 桌面端那样对话：逐字输出、显示思考过程、Markdown 排版、复制 / 重新生成 / 修改提问、多段历史对话、面板可拖宽",
+ "bundle": "wenxian-1.0.27.bundle",
+ "sig": "mn0sM6THGAjms5JaDlHanH24K9ocLMZJQEFhrZ2dpDsgoKIdbXa+FiV8oN9to57Uhcgc1USS9u3b6J4ym8HPCQ==",
  "date": "2026-11-28"
 }
