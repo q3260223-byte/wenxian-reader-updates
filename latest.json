@@ -1,7 +1,7 @@
 {
- "version": "1.0.23",
- "notes": "可以打开知网的 CAJ 文件：自动转成 PDF 再阅读",
- "bundle": "wenxian-1.0.23.bundle",
- "sig": "fapR6fcnxDBBQEYmWBUTKoJo6xvKLIywwPAca0LoJpZtjN0cIbK6WP0SpXpC9eFYBdgDX4fx9kLjcJbr1txeBg==",
- "date": "2026-11-21"
+ "version": "1.0.24",
+ "notes": "新增写作工作台：场景栏、课题、侧边助理、写作与导出 Word、研究笔记、投稿前检查、语音输入",
+ "bundle": "wenxian-1.0.24.bundle",
+ "sig": "aRNp30mEB3IXneU49VkPyjf2JSCQ7/870QyOe16Tr/+Pzrq9cUM7KVXdzzC8esTyBksjwLQSEhQlOKwPl9ChAA==",
+ "date": "2026-11-28"
 }
