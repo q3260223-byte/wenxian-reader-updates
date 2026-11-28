@@ -1,7 +1,7 @@
 {
- "version": "1.0.30",
- "notes": "配色挪进了「设置」，顶栏的「检查更新」平时不占地方、有新版本时才出现；新建课题后马上在里面开新对话也能切过去了；统一配置里新加的 Claude 不用重开应用就能用上（深想按钮会自己出现）",
- "bundle": "wenxian-1.0.30.bundle",
- "sig": "Ct598NVPmmwMVu9M6ikpupgRVDa0VCTS5kdRMwpY/GFKtUS6NJNYjOKMwIDMAM7aDe8h+8By6Y56udTI99jmBA==",
+ "version": "1.0.31",
+ "notes": "助理能直接生成 Word 文件了：改稿时可以出一份修订模式（每处增删都能在 Word 里逐条接受或拒绝）和一份清稿，存进「下载」；也能新建一份稿子。对话里的文件和你发的附件，点一下就在右边看。助理要是说做好了文件却没真的生成，回答下面会提醒你",
+ "bundle": "wenxian-1.0.31.bundle",
+ "sig": "kp9l/IXuO0y5ZSCwyUHgJepScYoAP8jE5uzQ/ViDfbbBPXmEtwz1ekNEoOwtZO+RSDwFuWO0so9AebHEnj9lBA==",
  "date": "2026-11-28"
 }
