@@ -1,7 +1,7 @@
 {
- "version": "1.0.31",
- "notes": "助理能直接生成 Word 文件了：改稿时可以出一份修订模式（每处增删都能在 Word 里逐条接受或拒绝）和一份清稿，存进「下载」；也能新建一份稿子。对话里的文件和你发的附件，点一下就在右边看。助理要是说做好了文件却没真的生成，回答下面会提醒你",
- "bundle": "wenxian-1.0.31.bundle",
- "sig": "kp9l/IXuO0y5ZSCwyUHgJepScYoAP8jE5uzQ/ViDfbbBPXmEtwz1ekNEoOwtZO+RSDwFuWO0so9AebHEnj9lBA==",
- "date": "2026-11-28"
+ "version": "1.0.32",
+ "notes": "语音输入说清楚每一步：正在听、正在转文字；录到的是静音（多半是麦克风没授权，或安装包太旧）会直接告诉你怎么办，不再出现一段莫名其妙的文字；转文字固定走 OpenAI，这台电脑没填 OpenAI 的 Key 时用统一配置里的",
+ "bundle": "wenxian-1.0.32.bundle",
+ "sig": "+70W2R8cGZ1TNjftH8rqTsle+Ljy4zgfbOWtoCXm0hTVF1P47SgfkqMpVIm2xMlX/5wWORXNg218v+Al/YHlAQ==",
+ "date": "2026-11-29"
 }
