@@ -1,7 +1,7 @@
 {
- "version": "1.0.32",
- "notes": "语音输入说清楚每一步：正在听、正在转文字；录到的是静音（多半是麦克风没授权，或安装包太旧）会直接告诉你怎么办，不再出现一段莫名其妙的文字；转文字固定走 OpenAI，这台电脑没填 OpenAI 的 Key 时用统一配置里的",
- "bundle": "wenxian-1.0.32.bundle",
- "sig": "+70W2R8cGZ1TNjftH8rqTsle+Ljy4zgfbOWtoCXm0hTVF1P47SgfkqMpVIm2xMlX/5wWORXNg218v+Al/YHlAQ==",
+ "version": "1.0.33",
+ "notes": "新增「使用情况」：只在本机记用了哪些功能、多少次、多久、出过什么错，不记你读的写的问的内容；设置里能看、能关、能导出给开发者。助理回答里句号不再单独掉到下一行；投稿、写作顶部下拉框文字居中。",
+ "bundle": "wenxian-1.0.33.bundle",
+ "sig": "HNaBaU3uRQOY6qoatGjglFCwLy/V+LpH2nBuQ/DINnR6Ro65k3G/amrDjVU5r+eBJXJgeDpqbYCEuNE7t7EbAQ==",
  "date": "2026-11-29"
 }
