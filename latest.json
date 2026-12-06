@@ -1,7 +1,7 @@
 {
- "version": "1.0.33",
- "notes": "新增「使用情况」：只在本机记用了哪些功能、多少次、多久、出过什么错，不记你读的写的问的内容；设置里能看、能关、能导出给开发者。助理回答里句号不再单独掉到下一行；投稿、写作顶部下拉框文字居中。",
- "bundle": "wenxian-1.0.33.bundle",
- "sig": "HNaBaU3uRQOY6qoatGjglFCwLy/V+LpH2nBuQ/DINnR6Ro65k3G/amrDjVU5r+eBJXJgeDpqbYCEuNE7t7EbAQ==",
- "date": "2026-11-29"
+ "version": "1.0.34",
+ "notes": "阅读页：当前句的底色能取消（再点一下、点空白处或按 Esc）；选中的文字和高亮按原字一行一条，不再叠成深色块、和字上下错开；各处「复制」按钮恢复可用；拖选不再把页面外的字带进来。",
+ "bundle": "wenxian-1.0.34.bundle",
+ "sig": "KlMgAD6Q/tLwOJj7dp8wYZ8/i0FQb1KrTH3UP/yJmrIRElhMlUFqjejDapH7fik/+l5rn8v2x2MDTi4CMQMtBw==",
+ "date": "2026-12-06"
 }
