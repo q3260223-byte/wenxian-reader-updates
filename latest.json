@@ -1,7 +1,7 @@
 {
- "version": "1.0.34",
- "notes": "阅读页：当前句的底色能取消（再点一下、点空白处或按 Esc）；选中的文字和高亮按原字一行一条，不再叠成深色块、和字上下错开；各处「复制」按钮恢复可用；拖选不再把页面外的字带进来。",
- "bundle": "wenxian-1.0.34.bundle",
- "sig": "KlMgAD6Q/tLwOJj7dp8wYZ8/i0FQb1KrTH3UP/yJmrIRElhMlUFqjejDapH7fik/+l5rn8v2x2MDTi4CMQMtBw==",
+ "version": "1.0.35",
+ "notes": "修好「复制」：1.0.34 里点了没反应，现在各处的「复制」按钮都能用了。",
+ "bundle": "wenxian-1.0.35.bundle",
+ "sig": "GpQ2nkDn4k6DiGYoOHyhc+lAy4SriUHIhFds3bSFmMiJgDld2jNTbvIKaWsmiNCThkdmsLHuMLDos8cqw+fhDQ==",
  "date": "2026-12-06"
 }
